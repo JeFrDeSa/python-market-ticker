@@ -1,0 +1,27 @@
+# Ticker Configuration
+# Modify this file to request different analyses.
+# Run: ticker run --config ticker.yaml
+
+symbol: BTC/USD
+exchange: TWELVEDATA
+timeframe: 1h
+limit: 500
+
+indicators:
+  rsi:
+    period: 14
+
+  sma:
+    periods: [20, 50]
+
+  ema:
+    periods: [50, 200]
+
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+
+  bollinger:
+    period: 20
+    std_dev: 2.0

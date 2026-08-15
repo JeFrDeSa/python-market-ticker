@@ -1,0 +1,57 @@
+[tool.poetry]
+name = "ticker"
+version = "0.0.1"
+description = "LLM-driven market analysis CLI"
+authors = ["JeFrDeSa <jfds.dev@gmail.com>"]
+packages = [{include = "ticker"}]
+
+[tool.poetry.scripts]
+ticker = "ticker.cli:main"
+
+[tool.poetry.dependencies]
+
+# PYTHON PACKAGE INDEX (PyPI)
+python = "^3.12.0"
+pyyaml = "^6.0"
+pydantic = "^2.0"
+requests = "^2.31"
+pandas = "^2.2.3"
+numpy = "~2.1.3"
+ta = "^0.11"
+keyring = "^25.0"
+python-dotenv = "^1.0"
+
+[tool.poetry.group.dev.dependencies]
+
+# PYTHON PACKAGE INDEX (PyPI)
+# Linter
+ruff = "^0.14.0"
+
+# Testing
+pytest = "^8.3.0"
+pytest-cov = "^5.0.0"
+
+# RUFF LINTER CONFIG
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+select = [
+    # pycodestyle
+    "E",
+    # Pyflakes
+    "F",
+    # pycodestyle warnings
+    "W",
+    # pyupgrade
+    "UP",
+    # flake8-bugbear
+    #"B",
+    # flake8-simplify
+    "SIM",
+    # isort
+    "I",
+    # Pylint warnings
+    "PLW",
+]
+ignore = ["F401"]

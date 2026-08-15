@@ -1,0 +1,17 @@
+# [run]:
+#   branch      Enables the branch coverage in the report additional to the line coverage.
+#   omit        Ignores the specified files in the coverage report.
+
+# [html]:
+#   directory   The coverage report directory (default htmlcov)
+
+[run]
+branch = True
+omit =
+    **/__init__.py
+
+    # Test related files/folders
+    */tests/*
+
+[html]
+directory = cov_report
